@@ -1,0 +1,134 @@
+📰 AI Video Generation Tool
+
+🚀 AI-powered Video Generator that scrapes trending news articles, converts them into short scripts, generates narrations using Text-to-Speech (TTS), and creates 30–60 second videos with text overlays, images, and synchronized audio.
+
+📌 Features
+
+✅ Scrapes trending news from Google News, Reddit, and Hacker News
+
+✅ Supports custom RSS feeds
+
+✅ Cleans & summarizes article content automatically
+
+✅ Fetches relevant images via Pexels API
+
+✅ Generates narration using Google Text-to-Speech (gTTS)
+
+✅ Creates videos with OpenCV + MoviePy
+
+✅ Supports intro, news segments, and outro with proper timing
+
+✅ Customizable settings via config.json
+
+🛠️ Tech Stack
+
+Python 3.9+
+
+requests, feedparser, beautifulsoup4 → for scraping news
+
+gTTS → for AI narration
+
+opencv-python, numpy → for video rendering
+
+moviepy → for audio/video synchronization & transitions
+
+Pillow → for image handling
+
+📂 Project Structure
+📁 ai-video-generator
+│── main.py                 # Entry point
+│── config.json             # Configuration file
+│── requirements.txt        # Dependencies
+│── output_videos/          # Generated videos
+│── README.md               # Documentation
+
+⚙️ Installation
+
+Clone the repository
+
+git clone https://github.com/AshishS1709/AI_VIDEO-GEN-TOOL.git
+cd ai-video-generator
+
+
+Create & activate virtual environment
+
+python -m venv venv
+source venv/bin/activate   # macOS/Linux
+venv\Scripts\activate      # Windows
+
+
+Install dependencies
+
+pip install -r requirements.txt
+
+
+Set up config.json
+
+{
+  "sources": {
+    "google_news": {"enabled": true, "rss_urls": [...]},
+    "reddit": {"enabled": true, "subreddits": ["news", "worldnews"]},
+    "hacker_news": {"enabled": true},
+    "additional_rss": {"enabled": false, "feeds": []}
+  },
+  "apis": {
+    "pexels": "YOUR_PEXELS_API_KEY"
+  },
+  "output": {
+    "directory": "output_videos",
+    "max_trends": 5,
+    "cleanup": true
+  }
+}
+
+▶️ Usage
+
+Run the tool with:
+
+python generate_video_tool.py
+
+
+Example output:
+
+🚀 Enhanced AI News Video Generator - FIXED VERSION
+📡 Now with proper audio synchronization!
+
+🎬 Success! Enhanced video created: output_videos/final_video_20250820.mp4
+
+🎥 Video Pipeline
+
+Scraping → Collect trending news (Google News, Reddit, Hacker News, RSS).
+
+Image Fetching → Query Pexels API for related images.
+
+Script Generation → Build script with title + summary.
+
+Narration → Convert script into audio using gTTS.
+
+Video Creation → Render slides with OpenCV, overlay text & images.
+
+Enhancement → Add audio, transitions & export final video.
+
+📌 Example Use Cases
+
+📺 Automated daily news videos
+
+🎓 Educational / research content generation
+
+📱 Quick social media video content
+
+📰 AI-driven news summarization + visualization
+
+🚧 Future Improvements
+
+🔹 Integrate LLM-based summarization for better scripts
+
+🔹 Support multiple languages for narration
+
+🔹 Add voice cloning / advanced TTS options
+
+🔹 Auto-upload videos to YouTube / social media
+
+📜 License
+
+This project is licensed under the MIT License – free to use and modify.
