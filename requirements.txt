@@ -1,0 +1,9 @@
+requests
+feedparser
+beautifulsoup4
+lxml        # (recommended parser for BeautifulSoup)
+opencv-python
+numpy
+gTTS
+moviepy
+Pillow

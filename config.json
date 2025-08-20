@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "google_news": {
+      "enabled": true,
+      "rss_urls": [
+        "https://news.google.com/rss?topic=h&hl=en&gl=US",
+        "https://news.google.com/rss?topic=w&hl=en&gl=US",
+        "https://news.google.com/rss?topic=t&hl=en&gl=US",
+        "https://news.google.com/rss?topic=b&hl=en&gl=US",
+        "https://news.google.com/rss?topic=s&hl=en&gl=US"
+      ]
+    },
+    "reddit": {
+      "enabled": true,
+      "subreddits": [
+        "news",
+        "worldnews",
+        "technology",
+        "politics",
+        "business",
+        "science"
+      ]
+    },
+    "hacker_news": {
+      "enabled": true
+    },
+    "additional_rss": {
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.reuters.com/reuters/topNews",
+          "name": "Reuters"
+        },
+        {
+          "url": "https://rss.cnn.com/rss/edition.rss",
+          "name": "CNN"
+        }
+      ]
+    }
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background_color": [25, 25, 25],
+    "text_color": [255, 255, 255],
+    "highlight_color": [0, 150, 255],
+    "font_scale": 1.2,
+    "line_spacing": 40,
+    "margin": 60,
+    "segment_duration": 8,
+    "intro_duration": 5,
+    "outro_duration": 5
+  },
+  "output": {
+    "directory": "output_videos",
+    "max_trends": 5,
+    "cleanup": true
+  },
+  "apis": {
+    "pexels": "v2VxiughYlY5k10EBULCxfjVIkFxtFs8lEml2jjaYm3a1zKyMdAl8fZW"
+  },
+  "debug": {
+    "log_level": "INFO",
+    "save_intermediate": false
+  }
+}
